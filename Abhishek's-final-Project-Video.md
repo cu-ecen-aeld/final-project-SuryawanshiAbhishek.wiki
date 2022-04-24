@@ -17,10 +17,15 @@
 
 # Challenges:
 
-* Understanding the yocto build system to bring-up the raspberry-pi.
+* Understanding the Yocto build system to bring-up the raspberry-pi.
 * Getting the I2C-based HTUD21 sensor up and running.
-* Setting up the yocto recipe for a reference using file based approach as opposed to the github based repo.
+* Setting up the Yocto recipe for a reference using file based approach as opposed to the github based repo.
 * Setting up NTP support for real-time computation and init-script addition to modify ntp.conf/ wpa_supplicant.conf at boot
 
 # Lessons Learned:
 
+* Learned about the agile methodology, markdown language and importance of scrum system works as well as usage of github in issue tracking.
+* Board bring-up using customized embedded Linux image.
+* Understood various powerful features of Yocto over Buildroot and the importance of an incremental build approach.
+* Learned how to create yocto recipes, meta-layers and init-scripts. 
+* Researching before working can significantly reduce the number of issues that could arise.
