@@ -1,6 +1,6 @@
 # Overview:
 
-* This page provides an overview of work done by Abhishek Suryawanshi in AESD Final Project
+* This page provides an overview of work done by Abhishek Suryawanshi in AESD Final Project - Indoor Ambience Parameters Sensing
 
 # Video Link:
 
@@ -9,8 +9,8 @@
 * Setup the required Yocto environment on Raspberry pi 4.
 * Setup the required Wifi, SSH configuration to enable wifi support for the Raspberry pi 4.
 * Added wifi init-script which detects and connects fixed wifi at startup. 
-* Enabled the NTP support for a yocto environment and added ntp init-script to modify ntp.conf at boot.  
-* Enabled the I2C support for a yocto environment and autoload the I2C module at boot.
+* Enabled the NTP support for a Yocto environment and added ntp init-script to modify ntp.conf at boot.  
+* Enabled the I2C support for a Yocto environment and autoload the I2C module at boot.
 * Interfaced the user-space application for the HTUD21 Humidity sensor and created the recipe for adding the package to the image.
 * Modified the client code to timestamp the sensor's measurement value.
 * Project Demonstration.
@@ -24,8 +24,8 @@
 
 # Lessons Learned:
 
-* Learned about the agile methodology, markdown language and importance of scrum system works as well as usage of github in issue tracking.
+* Learned about the agile methodology, markdown language, and importance of scrum system works as well as usage of github in issue tracking.
 * Board bring-up using customized embedded Linux image.
 * Understood various powerful features of Yocto over Buildroot and the importance of an incremental build approach.
-* Learned how to create yocto recipes, meta-layers and init-scripts. 
+* Learned how to create Yocto recipes, meta-layers, and init-scripts. 
 * Researching before working can significantly reduce the number of issues that could arise.
