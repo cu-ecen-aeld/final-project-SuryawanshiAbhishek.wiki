@@ -3,7 +3,7 @@
 * This page provides an overview of work done by Abhishek Suryawanshi in AESD Final Project - Indoor Ambience Parameters Sensing
 
 # Video Link:
-
+  Click[here](https://drive.google.com/file/d/1TxYgilUFLfdwMJ2R_Dr9QA_QOFN6tWgt/view?usp=sharing) for demo video
 # Video Outline:
 
 * Setup the required Yocto environment on Raspberry pi 4.
